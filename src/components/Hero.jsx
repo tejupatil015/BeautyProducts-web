@@ -36,3 +36,56 @@ const Hero = () => {
         },
     ];
 
+    return (
+        <section className="hero">
+            <Swiper
+                modules={[Autoplay]}
+                autoplay={{
+                    delay: 3000,
+                    disableOnInteraction: false,
+                }}
+                loop={true}
+                speed={800}
+                className="hero-swiper"
+            >
+                {slides.map((slide, index) => (
+                    <SwiperSlide key={index}>
+
+                        <div
+                            className="hero-slide"
+                            style={{
+                                backgroundImage: `url(${slide.image})`,
+                            }}
+                        >
+
+                            <div className="hero-overlay">
+
+                                <p className="small-text">
+                                    {slide.smallText}
+                                </p>
+
+                                <h1>
+                                    {slide.title}
+                                </h1>
+
+                                <p className="description">
+                                    {slide.description}
+                                </p>
+
+                                <button>
+                                    Shop Now
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </SwiperSlide>
+                ))}
+            </Swiper>
+
+        </section>
+    );
+};
+
+export default Hero;
