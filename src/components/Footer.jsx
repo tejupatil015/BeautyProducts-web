@@ -115,3 +115,18 @@ const Footer = () => {
 
       </div>
 
+      {/* BOTTOM */}
+
+      <div className="footer-bottom">
+
+        <p>
+          Made with love for beauty.
+        </p>
+
+      </div>
+
+    </footer>
+  );
+};
+
+export default Footer;
