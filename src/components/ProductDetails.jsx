@@ -8,10 +8,9 @@ const ProductDetails = () => {
   // Cart Context
   const { cart, setCart } = useContext(CartContext);
 
-  // URL मधून id घेणे
+  
   const { id } = useParams();
 
-  // त्या id चा product शोधणे
   const product = products.find(
     (item) => item.id === Number(id)
   );
@@ -28,7 +27,7 @@ const ProductDetails = () => {
   const [notification, setNotification] = useState("");
 
 
-  // Product सापडला नाही तर
+  // Product 
   if (!product) {
     return <h2>Product not found</h2>;
   }
@@ -58,7 +57,7 @@ const ProductDetails = () => {
     }
 
 
-    // Product नवीन असेल
+    // Product 
     else {
 
       setCart([
@@ -78,7 +77,7 @@ const ProductDetails = () => {
     );
 
 
-    // 2.5 seconds नंतर notification remove
+    
     setTimeout(() => {
       setNotification("");
     }, 2500);
