@@ -17,7 +17,7 @@ const PromoBanner = () => {
                     <p className="promo-label">
                         NEW COLLECTION
                     </p>
-                    
+
                     <h2>
                         Intensive Glow C+
                         <br />
