@@ -27,3 +27,28 @@ const PromoBanner = () => {
                 </div>
             </div>
 
+
+            {/*    RIGHT BANNER */}
+            <div className="promo-card">
+                <img
+                    src={banner2}
+                    alt="25% off Everything"
+                />
+
+                <div className="promo-content">
+                    <h2>25% off Everything</h2>
+
+                    <p  className="promo-description">
+                        Makeup with extended range in
+                        <br />
+                        colors for every human.
+                    </p>
+
+                    <button> SHOP NOW </button>
+                </div>
+            </div>
+        </section>
+    );
+};
+
+export default PromoBanner
