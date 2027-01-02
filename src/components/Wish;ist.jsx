@@ -36,3 +36,39 @@ const Wishlist = () => {
       return [...currentCart, { ...product, quantity: 1 }];
     });
   };
+  
+  return (
+
+    <section className="wishlist-page">
+
+      <div className="wishlist-heading">
+
+        <h1>
+          <FaHeart />
+          Your Wishlist
+        </h1>
+
+        <p>
+          Your favorite beauty essentials
+        </p>
+
+      </div>
+
+
+      {wishlist.length === 0 ? (
+
+        <div className="empty-wishlist">
+
+          <FaHeart />
+
+          <h2>
+            Your wishlist is empty
+          </h2>
+
+          <p>
+            Add products you love to your wishlist.
+          </p>
+
+        </div>
+
+      ) : (
