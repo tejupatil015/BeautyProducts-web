@@ -101,3 +101,47 @@ const Wishlist = () => {
                 </button>
 
               </div>
+              
+              <div className="wishlist-info">
+
+                <p className="wishlist-price">
+                  ${Number(product.price).toFixed(2)}
+                </p>
+
+                <Link
+                  to={`/product/${product.id}`}
+                  className="wishlist-product-link"
+                >
+                  <h3>{product.name}</h3>
+                </Link>
+
+
+                <button
+                  className="wishlist-cart-btn"
+                  onClick={() =>
+                    addToCart(product)
+                  }
+                >
+
+                  <FaShoppingCart />
+
+                  Add to Cart
+
+                </button>
+
+              </div>
+
+            </div>
+
+          ))}
+
+        </div>
+
+      )}
+
+    </section>
+
+  );
+};
+
+export default Wishlist;
