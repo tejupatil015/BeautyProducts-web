@@ -6,7 +6,6 @@ import {
   FaShoppingCart
 } from "react-icons/fa";
 
-
 import { WishlistContext } from "../context/WishlistContext";
 import { CartContext } from "../context/CartContext";
 
@@ -36,7 +35,8 @@ const Wishlist = () => {
       return [...currentCart, { ...product, quantity: 1 }];
     });
   };
-  
+
+
   return (
 
     <section className="wishlist-page">
@@ -72,7 +72,8 @@ const Wishlist = () => {
         </div>
 
       ) : (
- <div className="wishlist-grid">
+
+        <div className="wishlist-grid">
 
           {wishlist.map((product) => (
 
@@ -101,7 +102,8 @@ const Wishlist = () => {
                 </button>
 
               </div>
-              
+
+
               <div className="wishlist-info">
 
                 <p className="wishlist-price">
