@@ -72,3 +72,32 @@ const Wishlist = () => {
         </div>
 
       ) : (
+ <div className="wishlist-grid">
+
+          {wishlist.map((product) => (
+
+            <div
+              className="wishlist-card"
+              key={product.id}
+            >
+
+              <div className="wishlist-image">
+
+                <Link to={`/product/${product.id}`}>
+                  <img
+                    src={product.image}
+                    alt={product.name}
+                  />
+                </Link>
+
+
+                <button
+                  className="remove-wishlist"
+                  onClick={() =>
+                    toggleWishlist(product)
+                  }
+                >
+                  <FaTrash />
+                </button>
+
+              </div>
